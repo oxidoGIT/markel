@@ -30,3 +30,7 @@
 .exercise .feedback[data-state="correct"] { color: var(--success); }
 .exercise .feedback[data-state="incorrect"] { color: var(--error); }
 .return-link { margin: 1.5rem 0 0; }
+.task-list { margin: 0; }
+.task-list dt { margin-top: .75rem; font-weight: 700; }
+.task-list dd { margin: .15rem 0 0; }
+.task-list a { color: var(--accent); }
