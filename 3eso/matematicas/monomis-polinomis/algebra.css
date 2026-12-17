@@ -34,3 +34,6 @@
 .task-list dt { margin-top: .75rem; font-weight: 700; }
 .task-list dd { margin: .15rem 0 0; }
 .task-list a { color: var(--accent); }
+.classroom-sessions { margin-top: 1rem; }
+.classroom-sessions summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+.classroom-sessions p { margin: .75rem 0 0; }
