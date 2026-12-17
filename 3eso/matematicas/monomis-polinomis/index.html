@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monomis i polinomis · Matemàtiques · 3r ESO</title>
+  <meta name="description" content="Teoria breu, exemples resolts i exercicis de llenguatge algebraic, monomis i polinomis de 3r d’ESO.">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../nombres/apartat.css">
+  <link rel="stylesheet" href="algebra.css">
+  <script src="practica.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contingut">Salta al contingut</a>
+  <header class="hero">
+    <div class="hero__inner">
+      <nav class="crumbs" aria-label="Fil d’Ariadna"><a href="../../../index.html">Inici</a><span>›</span><a href="../../index.html">3r ESO</a><span>›</span><a href="../index.html">Matemàtiques</a><span>›</span><span aria-current="page">Monomis i polinomis</span></nav>
+      <a class="back" href="../index.html">← Totes les unitats de Matemàtiques</a>
+      <p class="eyebrow">Matemàtiques · 3r ESO</p>
+      <h1>Monomis i polinomis</h1>
+      <p class="hero__intro">Repassa la regla, mira l’exemple resolt i posa-la en pràctica.</p>
+      <nav class="section-nav" aria-label="Apartats de repàs">
+        <a href="#llenguatge">Llenguatge algebraic</a>
+        <a href="#monomis">Monomis</a>
+        <a href="#valor">Valor numèric</a>
+        <a href="#polinomis">Polinomis</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contingut">
+    <section class="unit-section" id="llenguatge" aria-labelledby="t-llenguatge">
+      <h2 id="t-llenguatge">Llenguatge algebraic</h2>
+      <article class="theory-card">
+        <h3>Què agrupa el parèntesi?</h3>
+        <p>Tria una lletra per al nombre desconegut. Si <var>x</var> és un enter, el següent és <span class="formula">x + 1</span> i dos nombres parells consecutius es poden escriure com <span class="formula">2x</span> i <span class="formula">2x + 2</span>. En un enunciat, agrupa primer allò que es multiplica, es divideix o s’eleva tot junt.</p>
+        <p><strong>Exemple resolt.</strong> El triple de la suma d’un nombre i quatre és <span class="formula">3(x + 4)</span>. Primer sumem quatre al nombre i després multipliquem tota la suma per tres.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>El quadrat d’una suma</h3>
+          <form data-answer="b">
+            <fieldset><legend>Com s’escriu «el quadrat de la suma d’un nombre i tres»?</legend>
+              <label><input type="radio" name="answer" value="a" required> x² + 3</label>
+              <label><input type="radio" name="answer" value="b"> (x + 3)²</label>
+              <label><input type="radio" name="answer" value="c"> x + 3²</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu primer la suma sencera.</p></details>
+          <details><summary>Solució</summary><p><strong>(x + 3)².</strong> El quadrat s’aplica a tot el parèntesi.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Nombres senars consecutius</h3>
+          <form data-answer="c">
+            <fieldset><legend>Quina parella representa dos nombres senars consecutius, si n és un enter?</legend>
+              <label><input type="radio" name="answer" value="a" required> 2n i 2n + 2</label>
+              <label><input type="radio" name="answer" value="b"> 2n + 1 i 2n + 2</label>
+              <label><input type="radio" name="answer" value="c"> 2n + 1 i 2n + 3</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Del 7 al següent senar hi ha dues unitats.</p></details>
+          <details><summary>Solució</summary><p><strong>2n + 1 i 2n + 3.</strong> El primer és un parell més un. Per trobar el següent senar, hi sumem dos.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="monomis" aria-labelledby="t-monomis">
+      <h2 id="t-monomis">Monomis</h2>
+      <article class="theory-card">
+        <h3>Coeficient, part literal i grau</h3>
+        <p>En <span class="formula">−4x²y³</span>, el coeficient és −4 i la part literal és x²y³. El grau és la suma dels exponents, <strong>2 + 3 = 5</strong>.</p>
+        <ul>
+          <li><strong>Suma i resta.</strong> Agrupa només els monomis amb les mateixes lletres i exponents. Opera els coeficients i conserva la part literal.</li>
+          <li><strong>Producte.</strong> Multiplica els coeficients i suma els exponents de cada lletra.</li>
+          <li><strong>Quocient.</strong> Divideix els coeficients i resta els exponents de cada lletra, amb denominador diferent de zero. Si queda un exponent negatiu, el resultat no és un monomi.</li>
+        </ul>
+        <p class="worked"><strong>Exemple resolt.</strong> <span class="formula">7x²y − 3x²y + xy² = 4x²y + xy²</span>. Els dos primers termes són semblants.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Redueix termes semblants</h3>
+          <form data-answer="a">
+            <fieldset><legend>Redueix 2a²b − 7a²b + 3ab².</legend>
+              <label><input type="radio" name="answer" value="a" required> −5a²b + 3ab²</label>
+              <label><input type="radio" name="answer" value="b"> −2a²b</label>
+              <label><input type="radio" name="answer" value="c"> −5a²b²</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Compara els exponents de cada lletra abans de sumar.</p></details>
+          <details><summary>Solució</summary><p><strong>−5a²b + 3ab².</strong> Els dos termes amb a²b donen (2 − 7)a²b. El terme amb ab² es conserva.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Multiplica i divideix</h3>
+          <form data-answer="b">
+            <fieldset><legend>Simplifica [(−3x²y) · (4xy³)] / (2xy), amb x i y diferents de zero.</legend>
+              <label><input type="radio" name="answer" value="a" required> −6x³y⁴</label>
+              <label><input type="radio" name="answer" value="b"> −6x²y³</label>
+              <label><input type="radio" name="answer" value="c"> 6x²y³</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Resol primer el producte del numerador.</p></details>
+          <details><summary>Solució</summary><p>El numerador és −12x³y⁴. En dividir per 2xy, obtenim <strong>−6x²y³</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="valor" aria-labelledby="t-valor">
+      <h2 id="t-valor">Valor numèric</h2>
+      <article class="theory-card">
+        <h3>Substitueix amb parèntesis</h3>
+        <p>Posa el valor de la variable entre parèntesis i calcula primer les potències. En <span class="formula">−x²</span>, el signe menys queda fora de la potència.</p>
+        <p><strong>Exemple resolt.</strong> Si P(x) = −x² + 2x + 1, llavors P(−3) = −(−3)² + 2(−3) + 1 = −9 − 6 + 1 = <strong>−14</strong>.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Substitueix un nombre negatiu</h3>
+          <form data-answer="-7" data-kind="number">
+            <label for="p-negatiu">Si P(x) = −x² + 3x + 11, quant val P(−3)?</label>
+            <input id="p-negatiu" type="text" name="answer" inputmode="decimal" required>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu P(−3) començant per −(−3)².</p></details>
+          <details><summary>Solució</summary><p>−(−3)² + 3(−3) + 11 = −9 − 9 + 11 = <strong>−7</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Potència parella i senar</h3>
+          <form data-answer="-1" data-kind="number">
+            <label for="q-negatiu">Si Q(x) = x³ + 2x² − 1, quant val Q(−2)?</label>
+            <input id="q-negatiu" type="text" name="answer" inputmode="decimal" required>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>El cub d’un nombre negatiu és negatiu.</p></details>
+          <details><summary>Solució</summary><p>(−2)³ + 2(−2)² − 1 = −8 + 8 − 1 = <strong>−1</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="polinomis" aria-labelledby="t-polinomis">
+      <h2 id="t-polinomis">Polinomis</h2>
+      <article class="theory-card">
+        <h3>Redueix, ordena i opera</h3>
+        <p>Un polinomi és una suma de monomis. Agrupa els termes del mateix grau i ordena’ls de grau més gran a més petit. El grau del polinomi és l’exponent més gran que queda després de reduir. El terme independent és el que no porta la variable.</p>
+        <p>Per sumar o restar, alinea els termes pel grau. En una resta, canvia el signe de <strong>tots</strong> els termes del segon polinomi abans d’agrupar.</p>
+        <p><strong>Exemple resolt.</strong> (4x² + x − 1) − (x² − 2x + 3) = 4x² + x − 1 − x² + 2x − 3 = <span class="formula">3x² + 3x − 4</span>.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Troba el grau després de reduir</h3>
+          <form data-answer="4" data-kind="number">
+            <label for="grau">Quin és el grau de 5x⁶ + 2x⁴ − 5x⁶ − 3x + 8?</label>
+            <input id="grau" type="text" name="answer" inputmode="decimal" required>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Mira què passa amb els termes de grau 6.</p></details>
+          <details><summary>Solució</summary><p>Els termes de grau 6 es cancel·len. Queda 2x⁴ − 3x + 8, de grau <strong>4</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Resta de polinomis</h3>
+          <form data-answer="c">
+            <fieldset><legend>Calcula (3x³ + 2x − 4) − (x³ − 5x + 1).</legend>
+              <label><input type="radio" name="answer" value="a" required> 2x³ − 3x − 3</label>
+              <label><input type="radio" name="answer" value="b"> 4x³ − 3x − 3</label>
+              <label><input type="radio" name="answer" value="c"> 2x³ + 7x − 5</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Què passa amb −5x i amb +1 quan treus el segon parèntesi?</p></details>
+          <details><summary>Solució</summary><p>3x³ + 2x − 4 − x³ + 5x − 1 = <strong>2x³ + 7x − 5</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <aside class="callout" aria-labelledby="referencia">
+      <h3 id="referencia">Lectura de suport</h3>
+      <p>Teide Digital, <cite>Matemàtiques 3. ProDigi</cite>, unitat 4 «Llenguatge algebraic», apartats «Monomis. Operacions» i «Polinomis. Operacions».</p>
+    </aside>
+    <p class="return-link"><a href="../index.html">← Totes les unitats de Matemàtiques</a></p>
+  </main>
+</body>
+</html>
