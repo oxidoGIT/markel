@@ -20,14 +20,31 @@
       <h1>Monomis i polinomis</h1>
       <p class="hero__intro">Repassa la regla, mira l’exemple resolt i posa-la en pràctica.</p>
       <nav class="section-nav" aria-label="Apartats de repàs">
+        <a href="#fitxa">Fitxa de classe</a>
         <a href="#llenguatge">Llenguatge algebraic</a>
         <a href="#monomis">Monomis</a>
         <a href="#valor">Valor numèric</a>
         <a href="#polinomis">Polinomis</a>
+        <a href="#ampliacio">Ampliació</a>
       </nav>
     </div>
   </header>
   <main id="contingut">
+    <section class="unit-section" id="fitxa" aria-labelledby="t-fitxa">
+      <h2 id="t-fitxa">Què cal fer de la fitxa?</h2>
+      <article class="theory-card">
+        <p>Les indicacions de classe fan servir la fitxa <cite>Polinomis3</cite>. Tria l’apartat que vulguis repassar abans de fer els exercicis de la fitxa.</p>
+        <dl class="task-list">
+          <dt><time datetime="2026-12-15">15 de desembre</time> · Sessions 2 i 3</dt>
+          <dd><a href="#monomis">Monomis</a>. Fitxa 1, exercici 1 a la sessió 2 i exercicis 2 i 3 a la sessió 3. Sumes, productes, quocients i operacions combinades.</dd>
+          <dt><time datetime="2026-12-17">17 de desembre</time> · Sessió 4</dt>
+          <dd><a href="#valor">Valor numèric</a>. Fitxa 2, exercici 1.</dd>
+          <dt><time datetime="2027-01-12">12 de gener</time> · Sessió 5</dt>
+          <dd><a href="#polinomis">Suma i resta de polinomis</a>. Fitxa 2, exercici 3.</dd>
+        </dl>
+      </article>
+    </section>
+
     <section class="unit-section" id="llenguatge" aria-labelledby="t-llenguatge">
       <h2 id="t-llenguatge">Llenguatge algebraic</h2>
       <article class="theory-card">
@@ -74,6 +91,8 @@
           <li><strong>Suma i resta.</strong> Agrupa només els monomis amb les mateixes lletres i exponents. Opera els coeficients i conserva la part literal.</li>
           <li><strong>Producte.</strong> Multiplica els coeficients i suma els exponents de cada lletra.</li>
           <li><strong>Quocient.</strong> Divideix els coeficients i resta els exponents de cada lletra, amb denominador diferent de zero. Si queda un exponent negatiu, el resultat no és un monomi.</li>
+          <li><strong>Potència.</strong> Eleva el coeficient i multiplica l’exponent de cada lletra pel de la potència.</li>
+          <li><strong>Operacions combinades.</strong> Resol parèntesis, potències, productes i quocients abans de sumar o restar.</li>
         </ul>
         <p class="worked"><strong>Exemple resolt.</strong> <span class="formula">7x²y − 3x²y + xy² = 4x²y + xy²</span>. Els dos primers termes són semblants.</p>
       </article>
@@ -103,6 +122,19 @@
           </form>
           <details><summary>Pista</summary><p>Resol primer el producte del numerador.</p></details>
           <details><summary>Solució</summary><p>El numerador és −12x³y⁴. En dividir per 2xy, obtenim <strong>−6x²y³</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Operacions combinades amb monomis</h3>
+          <form data-answer="b">
+            <fieldset><legend>Simplifica 6x⁵ − 2x² · (−3x³) + (x²)².</legend>
+              <label><input type="radio" name="answer" value="a" required> x⁴</label>
+              <label><input type="radio" name="answer" value="b"> 12x⁵ + x⁴</label>
+              <label><input type="radio" name="answer" value="c"> 12x⁹</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Fes el producte i la potència abans de reduir els termes.</p></details>
+          <details><summary>Solució</summary><p>El producte és −6x⁵ i la potència és x⁴. Per tant, 6x⁵ − (−6x⁵) + x⁴ = <strong>12x⁵ + x⁴</strong>.</p></details>
         </article>
       </div>
     </section>
@@ -135,6 +167,19 @@
           <details><summary>Pista</summary><p>El cub d’un nombre negatiu és negatiu.</p></details>
           <details><summary>Solució</summary><p>(−2)³ + 2(−2)² − 1 = −8 + 8 − 1 = <strong>−1</strong>.</p></details>
         </article>
+        <article class="exercise">
+          <h3>Substitueix amb coeficients fraccionaris</h3>
+          <form data-answer="b">
+            <fieldset><legend>Si P(x) = x³ − (1/2)x² + (1/4)x + 7, quant val P(−2)?</legend>
+              <label><input type="radio" name="answer" value="a" required> −5/2</label>
+              <label><input type="radio" name="answer" value="b"> −7/2</label>
+              <label><input type="radio" name="answer" value="c"> −3/2</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Calcula primer el cub i el quadrat de −2.</p></details>
+          <details><summary>Solució</summary><p>(−2)³ − (1/2)(−2)² + (1/4)(−2) + 7 = −8 − 2 − 1/2 + 7 = <strong>−7/2</strong>.</p></details>
+        </article>
       </div>
     </section>
 
@@ -143,6 +188,7 @@
       <article class="theory-card">
         <h3>Redueix, ordena i opera</h3>
         <p>Un polinomi és una suma de monomis. Agrupa els termes del mateix grau i ordena’ls de grau més gran a més petit. El grau del polinomi és l’exponent més gran que queda després de reduir. El terme independent és el que no porta la variable.</p>
+        <p>Un polinomi és complet quan té un terme de cada grau, des del grau més alt fins al terme independent. Si en falta algun, pots deixar-hi un espai o escriure-hi el coeficient zero.</p>
         <p>Per sumar o restar, alinea els termes pel grau. En una resta, canvia el signe de <strong>tots</strong> els termes del segon polinomi abans d’agrupar.</p>
         <p><strong>Exemple resolt.</strong> (4x² + x − 1) − (x² − 2x + 3) = 4x² + x − 1 − x² + 2x − 3 = <span class="formula">3x² + 3x − 4</span>.</p>
       </article>
@@ -170,11 +216,67 @@
           <details><summary>Pista</summary><p>Què passa amb −5x i amb +1 quan treus el segon parèntesi?</p></details>
           <details><summary>Solució</summary><p>3x³ + 2x − 4 − x³ + 5x − 1 = <strong>2x³ + 7x − 5</strong>.</p></details>
         </article>
+        <article class="exercise">
+          <h3>Resta amb dos parèntesis</h3>
+          <form data-answer="a">
+            <fieldset><legend>Si P = 2x² + x − 1, Q = x² − 4 i R = 3x + 2, calcula P − (Q − R).</legend>
+              <label><input type="radio" name="answer" value="a" required> x² + 4x + 5</label>
+              <label><input type="radio" name="answer" value="b"> x² − 2x + 1</label>
+              <label><input type="radio" name="answer" value="c"> x² + 4x − 3</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Resol Q − R. En restar el resultat a P hauràs de canviar el signe de tots els termes.</p></details>
+          <details><summary>Solució</summary><p>Q − R = x² − 3x − 6. Per tant, P − (Q − R) = 2x² + x − 1 − x² + 3x + 6 = <strong>x² + 4x + 5</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="ampliacio" aria-labelledby="t-ampliacio">
+      <h2 id="t-ampliacio">Ampliació de la fitxa</h2>
+      <article class="theory-card">
+        <h3>Productes i identitats notables</h3>
+        <p>Les fitxes 3 i 5 del dossier amplien els continguts de les sessions 2 a 5. Per multiplicar dos polinomis, multiplica cada terme del primer per tots els del segon i després redueix els termes semblants.</p>
+        <ul>
+          <li>Quadrat d’una suma: <span class="formula">(a + b)² = a² + 2ab + b²</span>.</li>
+          <li>Quadrat d’una diferència: <span class="formula">(a − b)² = a² − 2ab + b²</span>.</li>
+          <li>Producte d’una suma per una diferència: <span class="formula">(a + b)(a − b) = a² − b²</span>.</li>
+        </ul>
+        <p class="worked"><strong>Exemples resolts.</strong> (x + 2)(x − 5) = x² − 5x + 2x − 10 = <span class="formula">x² − 3x − 10</span>. En particular, (x + 2)² = <span class="formula">x² + 4x + 4</span>.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Producte de dos binomis</h3>
+          <form data-answer="a">
+            <fieldset><legend>Desenvolupa (x + 3)(2x − 1).</legend>
+              <label><input type="radio" name="answer" value="a" required> 2x² + 5x − 3</label>
+              <label><input type="radio" name="answer" value="b"> 2x² + 6x − 3</label>
+              <label><input type="radio" name="answer" value="c"> 2x² − 5x + 3</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Fes els quatre productes i agrupa els termes del mateix grau.</p></details>
+          <details><summary>Solució</summary><p>2x² − x + 6x − 3 = <strong>2x² + 5x − 3</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Quadrat d’una diferència</h3>
+          <form data-answer="c">
+            <fieldset><legend>Desenvolupa (2x − 3)².</legend>
+              <label><input type="radio" name="answer" value="a" required> 4x² − 9</label>
+              <label><input type="radio" name="answer" value="b"> 4x² + 9</label>
+              <label><input type="radio" name="answer" value="c"> 4x² − 12x + 9</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>El terme del mig val −2 · 2x · 3.</p></details>
+          <details><summary>Solució</summary><p>(2x)² − 2 · 2x · 3 + 3² = <strong>4x² − 12x + 9</strong>.</p></details>
+        </article>
       </div>
     </section>
 
     <aside class="callout" aria-labelledby="referencia">
-      <h3 id="referencia">Lectura de suport</h3>
+      <h3 id="referencia">Referències de classe</h3>
+      <p>Fitxa <cite>Polinomis3</cite>, fitxa 1 (exercicis 1–3) i fitxa 2 (exercicis 1 i 3). Les fitxes 3 i 5 donen suport a l’ampliació.</p>
       <p>Teide Digital, <cite>Matemàtiques 3. ProDigi</cite>, unitat 4 «Llenguatge algebraic», apartats «Monomis. Operacions» i «Polinomis. Operacions».</p>
     </aside>
     <p class="return-link"><a href="../index.html">← Totes les unitats de Matemàtiques</a></p>
