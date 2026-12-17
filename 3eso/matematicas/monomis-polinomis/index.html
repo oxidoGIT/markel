@@ -25,7 +25,10 @@
         <a href="#monomis">Monomis</a>
         <a href="#valor">Valor numèric</a>
         <a href="#polinomis">Polinomis</a>
-        <a href="#ampliacio">Ampliació</a>
+        <a href="#ampliacio">Productes i identitats</a>
+        <a href="#divisio">Divisió</a>
+        <a href="#ruffini">Ruffini</a>
+        <a href="#residu">Teorema del residu</a>
       </nav>
     </div>
   </header>
@@ -33,7 +36,7 @@
     <section class="unit-section" id="fitxa" aria-labelledby="t-fitxa">
       <h2 id="t-fitxa">Què cal fer de la fitxa?</h2>
       <article class="theory-card">
-        <p>Les indicacions de classe fan servir la fitxa <cite>Polinomis3</cite>. Tria l’apartat que vulguis repassar abans de fer els exercicis de la fitxa.</p>
+        <p>Tria un apartat per repassar abans de fer els exercicis indicats al Classroom de Matemàtiques.</p>
         <dl class="task-list">
           <dt><time datetime="2026-12-15">15 de desembre</time> · Sessions 2 i 3</dt>
           <dd><a href="#monomis">Monomis</a>. Fitxa 1, exercici 1 a la sessió 2 i exercicis 2 i 3 a la sessió 3. Sumes, productes, quocients i operacions combinades.</dd>
@@ -42,6 +45,22 @@
           <dt><time datetime="2027-01-12">12 de gener</time> · Sessió 5</dt>
           <dd><a href="#polinomis">Suma i resta de polinomis</a>. Fitxa 2, exercici 3.</dd>
         </dl>
+        <details class="classroom-sessions">
+          <summary>Altres sessions del Classroom</summary>
+          <dl class="task-list">
+            <dt>Sessió 1</dt>
+            <dd><a href="#llenguatge">Llenguatge algebraic</a>. Tres exercicis de la fitxa i un recurs interactiu.</dd>
+            <dt>Sessió 5 bis</dt>
+            <dd><a href="#polinomis">Suma i resta</a>. Full 2 de <cite>Polinomis4</cite> (operacions).</dd>
+            <dt>Sessions 6, 7 i 7 bis</dt>
+            <dd><a href="#ampliacio">Producte, identitats i operacions combinades</a>. Per ordre, són l’exercici 2 de la fitxa 3, l’exercici 1 de la fitxa 5 i l’exercici 4 de la fitxa 3.</dd>
+            <dt>Sessions 8 i 9</dt>
+            <dd><a href="#divisio">Divisió de polinomis</a>. La primera llista del Classroom cita l’exercici 2 (de n a u) de <cite>Divisió de polinomis</cite> i l’exercici 3 de la fitxa de la Universitat de València. Per a Ruffini, cita tots els apartats de l’exercici 4 de la fitxa de la Universitat de València.</dd>
+            <dt>Sessions 10, 12 i 13</dt>
+            <dd><a href="#ruffini">Ruffini</a>, <a href="#divisio">divisió</a> i <a href="#residu">teorema del residu</a>. El dossier d’exercicis proposats indica l’exercici 20 i, a la sessió 12, deu apartats dels exercicis 18 i 20 i la comprovació de l’exercici 21. A la sessió 13 es remet a l’exercici 1 de <cite>Polinomis5</cite>.</dd>
+          </dl>
+          <p>El Classroom també mostra una llista amb numeració repetida i altres apartats de producte i divisió. Consulta la indicació del professor per saber quins et corresponen.</p>
+        </details>
       </article>
     </section>
 
@@ -78,6 +97,19 @@
           </form>
           <details><summary>Pista</summary><p>Del 7 al següent senar hi ha dues unitats.</p></details>
           <details><summary>Solució</summary><p><strong>2n + 1 i 2n + 3.</strong> El primer és un parell més un. Per trobar el següent senar, hi sumem dos.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Una edat d’aquí a uns anys</h3>
+          <form data-answer="b">
+            <fieldset><legend>Si l’edat actual és x, com escrius el triple de l’edat que tindrà d’aquí a quatre anys?</legend>
+              <label><input type="radio" name="answer" value="a" required> 3x + 4</label>
+              <label><input type="radio" name="answer" value="b"> 3(x + 4)</label>
+              <label><input type="radio" name="answer" value="c"> x + 12</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu primer l’edat futura.</p></details>
+          <details><summary>Solució</summary><p>L’edat futura és x + 4. En multipliquem tota l’expressió per tres: <strong>3(x + 4)</strong>.</p></details>
         </article>
       </div>
     </section>
@@ -229,14 +261,27 @@
           <details><summary>Pista</summary><p>Resol Q − R. En restar el resultat a P hauràs de canviar el signe de tots els termes.</p></details>
           <details><summary>Solució</summary><p>Q − R = x² − 3x − 6. Per tant, P − (Q − R) = 2x² + x − 1 − x² + 3x + 6 = <strong>x² + 4x + 5</strong>.</p></details>
         </article>
+        <article class="exercise">
+          <h3>Suma amb graus que falten</h3>
+          <form data-answer="c">
+            <fieldset><legend>Calcula (2x⁴ − 3x² + 6) + (x³ + 3x² − 2x − 1).</legend>
+              <label><input type="radio" name="answer" value="a" required> 2x⁴ + x³ + 5</label>
+              <label><input type="radio" name="answer" value="b"> 2x⁴ + x³ + 6x² − 2x + 5</label>
+              <label><input type="radio" name="answer" value="c"> 2x⁴ + x³ − 2x + 5</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Deixa en blanc les posicions dels graus que falten i alinea els termes iguals.</p></details>
+          <details><summary>Solució</summary><p>Els termes de grau 2 es cancel·len. Els altres donen <strong>2x⁴ + x³ − 2x + 5</strong>.</p></details>
+        </article>
       </div>
     </section>
 
     <section class="unit-section" id="ampliacio" aria-labelledby="t-ampliacio">
-      <h2 id="t-ampliacio">Ampliació de la fitxa</h2>
+      <h2 id="t-ampliacio">Productes i identitats notables</h2>
       <article class="theory-card">
         <h3>Productes i identitats notables</h3>
-        <p>Les fitxes 3 i 5 del dossier amplien els continguts de les sessions 2 a 5. Per multiplicar dos polinomis, multiplica cada terme del primer per tots els del segon i després redueix els termes semblants.</p>
+        <p>Les sessions 6, 7 i 7 bis fan servir les fitxes 3 i 5 del dossier. Per multiplicar dos polinomis, multiplica cada terme del primer per tots els del segon i després redueix els termes semblants.</p>
         <ul>
           <li>Quadrat d’una suma: <span class="formula">(a + b)² = a² + 2ab + b²</span>.</li>
           <li>Quadrat d’una diferència: <span class="formula">(a − b)² = a² − 2ab + b²</span>.</li>
@@ -274,10 +319,121 @@
       </div>
     </section>
 
+    <section class="unit-section" id="divisio" aria-labelledby="t-divisio">
+      <h2 id="t-divisio">Divisió de polinomis</h2>
+      <article class="theory-card">
+        <h3>Quocient i residu</h3>
+        <p>Si el divisor és un monomi, divideix cada terme del dividend pel monomi. Si és un polinomi, ordena dividend i divisor de grau més gran a més petit i segueix aquests passos.</p>
+        <ol>
+          <li>Divideix el terme de grau més alt del dividend pel terme de grau més alt del divisor. Obtindràs un terme del quocient.</li>
+          <li>Multiplica el divisor per aquest terme i resta tot el producte. Continua amb el polinomi que queda.</li>
+          <li>Para quan el residu sigui zero o tingui grau menor que el divisor. Comprova <span class="formula">dividend = divisor · quocient + residu</span>.</li>
+        </ol>
+        <p class="worked"><strong>Exemple resolt.</strong> Dividim 2x⁴ + x³ − 3x² + 2x + 1 per x² + 1. El primer terme del quocient és 2x². El residu provisional és x³ − 5x² + 2x + 1. Prenem x com a segon terme i queda −5x² + x + 1. Amb −5 com a tercer terme obtenim <strong>Q = 2x² + x − 5</strong> i <strong>R = x + 6</strong>. En multiplicar (x² + 1) per Q i sumar R recuperem el dividend.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Divideix terme a terme</h3>
+          <form data-answer="a">
+            <fieldset><legend>Simplifica (12x⁵ − 8x³ + 4x²) / (4x²), amb x diferent de zero.</legend>
+              <label><input type="radio" name="answer" value="a" required> 3x³ − 2x + 1</label>
+              <label><input type="radio" name="answer" value="b"> 3x³ − 2x</label>
+              <label><input type="radio" name="answer" value="c"> 3x⁷ − 2x⁵ + 1</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Divideix cada terme per 4x², inclòs l’últim.</p></details>
+          <details><summary>Solució</summary><p>Els quocients són 3x³, −2x i 1. El resultat és <strong>3x³ − 2x + 1</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Troba el quocient i el residu</h3>
+          <form data-answer="b">
+            <fieldset><legend>Divideix x³ + 2x² − 2x + 6 per x² − 1.</legend>
+              <label><input type="radio" name="answer" value="a" required> Q = x − 2 i R = −x + 8</label>
+              <label><input type="radio" name="answer" value="b"> Q = x + 2 i R = −x + 8</label>
+              <label><input type="radio" name="answer" value="c"> Q = x + 2 i R = −2x + 6</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>El producte del divisor per x + 2 és x³ + 2x² − x − 2.</p></details>
+          <details><summary>Solució</summary><p>En restar aquest producte del dividend queda <strong>R = −x + 8</strong>, de grau 1. El quocient és <strong>Q = x + 2</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="ruffini" aria-labelledby="t-ruffini">
+      <h2 id="t-ruffini">Regla de Ruffini</h2>
+      <article class="theory-card">
+        <h3>Divisors de la forma x − a</h3>
+        <p>Ordena els coeficients del dividend i posa un zero en els graus que falten. Fes servir el nombre <var>a</var>. Amb <span class="formula">x + 2 = x − (−2)</span>, has de fer servir −2. Baixa el primer coeficient i, per a cada columna, multiplica el resultat anterior per <var>a</var> i suma el coeficient següent. L’últim resultat és el residu i els anteriors formen el quocient.</p>
+        <p><strong>Exemple resolt.</strong> Per dividir 2x³ − 5x + 1 per x + 2, comencem amb els coeficients 2, 0, −5 i 1. Baixem 2 i obtenim successivament 0 − 4 = −4, −5 + 8 = 3 i 1 − 6 = −5. Així, <strong>Q = 2x² − 4x + 3</strong> i <strong>R = −5</strong>.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Ruffini amb un grau absent</h3>
+          <form data-answer="c">
+            <fieldset><legend>Quocient de (x³ − 4x + 2) entre (x − 2).</legend>
+              <label><input type="radio" name="answer" value="a" required> x² + 2x + 2</label>
+              <label><input type="radio" name="answer" value="b"> x² − 2x</label>
+              <label><input type="radio" name="answer" value="c"> x² + 2x</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu els coeficients 1, 0, −4 i 2. Fes servir a = 2.</p></details>
+          <details><summary>Solució</summary><p>La darrera fila de Ruffini és 1, 2, 0, 2. El quocient és <strong>x² + 2x</strong> i el residu és 2.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Tria el signe correcte</h3>
+          <form data-answer="-8" data-kind="number">
+            <label for="ruffini-residu">Calcula el residu de dividir x⁴ − 3x² + 2x − 4 per x + 1.</label>
+            <input id="ruffini-residu" type="text" name="answer" inputmode="decimal" required>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu x + 1 com x − (−1) i col·loca un zero al lloc del terme x³.</p></details>
+          <details><summary>Solució</summary><p>Amb a = −1 i coeficients 1, 0, −3, 2, −4, la darrera fila és 1, −1, −2, 4, −8. El residu és <strong>−8</strong>.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section" id="residu" aria-labelledby="t-residu">
+      <h2 id="t-residu">Teorema del residu i del factor</h2>
+      <article class="theory-card">
+        <h3>Calcula el residu substituint</h3>
+        <p>Quan dividim P(x) per x − a, el residu és <span class="formula">P(a)</span>. Si P(a) = 0, la divisió és exacta, <var>a</var> és una arrel i x − a és un factor del polinomi.</p>
+        <p><strong>Exemple resolt.</strong> Si P(x) = x³ − 2x + 4, el residu en dividir per x − 3 és P(3) = 27 − 6 + 4 = <strong>25</strong>. Amb Q(x) = x² + x − 6, obtenim Q(2) = 4 + 2 − 6 = 0. En aquest cas, x − 2 és un factor.</p>
+      </article>
+      <div class="exercise-grid">
+        <article class="exercise">
+          <h3>Troba el coeficient perquè sigui exacte</h3>
+          <form data-answer="-3" data-kind="number">
+            <label for="residu-coeficient">Quin valor ha de tenir k perquè P(x) = x³ + kx − 2 sigui divisible per x − 2?</label>
+            <input id="residu-coeficient" type="text" name="answer" inputmode="decimal" required>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Escriu la condició que ha de complir P(2).</p></details>
+          <details><summary>Solució</summary><p>P(2) = 8 + 2k − 2. Igualant el resultat a zero, 6 + 2k = 0 i <strong>k = −3</strong>.</p></details>
+        </article>
+        <article class="exercise">
+          <h3>Passa d’una arrel a un factor</h3>
+          <form data-answer="b">
+            <fieldset><legend>Quin dels següents és un factor de P(x) = x² − x − 12?</legend>
+              <label><input type="radio" name="answer" value="a" required> x − 3</label>
+              <label><input type="radio" name="answer" value="b"> x + 3</label>
+              <label><input type="radio" name="answer" value="c"> x + 4</label>
+            </fieldset>
+            <button type="submit">Comprova</button><p class="feedback" aria-live="polite"></p>
+          </form>
+          <details><summary>Pista</summary><p>Prova el valor que fa zero cadascun dels tres possibles factors.</p></details>
+          <details><summary>Solució</summary><p>P(−3) = 9 + 3 − 12 = 0. Així, <strong>x + 3</strong> és un factor i P(x) = (x + 3)(x − 4).</p></details>
+        </article>
+      </div>
+    </section>
+
     <aside class="callout" aria-labelledby="referencia">
       <h3 id="referencia">Referències de classe</h3>
       <p>Fitxa <cite>Polinomis3</cite>, fitxa 1 (exercicis 1–3) i fitxa 2 (exercicis 1 i 3). Les fitxes 3 i 5 donen suport a l’ampliació.</p>
-      <p>Teide Digital, <cite>Matemàtiques 3. ProDigi</cite>, unitat 4 «Llenguatge algebraic», apartats «Monomis. Operacions» i «Polinomis. Operacions».</p>
+      <p>Alexia Classroom, secció «Polinomis». Documents de suport: <cite>Llenguatge algebraic</cite>, <cite>Polinomis4</cite> (full d’operacions i fitxa de la Universitat de València), <cite>Divisió de polinomis</cite>, dossier d’exercicis proposats i <cite>Polinomis5</cite>.</p>
+      <p>Teide Digital, <cite>Matemàtiques 3. ProDigi</cite>, unitat 4 «Llenguatge algebraic».</p>
     </aside>
     <p class="return-link"><a href="../index.html">← Totes les unitats de Matemàtiques</a></p>
   </main>
