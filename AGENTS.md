@@ -122,6 +122,7 @@ markel() {
 # Navigation And Structure
 
 - Every lesson page must fit the site's subject hierarchy.
+- In 3eso, keep each subject’s study palette. Set the subject slug on the root HTML element with data-subject, and load 3eso/subject-colors.css after the lesson styles using the correct relative path. The subject index uses the same palette on each subject link.
 - Provide a visible but unobtrusive breadcrumb near the top. Do not label the
   breadcrumb with the word `RUTA`.
 - Provide a top back/parent link that points to the correct parent subject page,

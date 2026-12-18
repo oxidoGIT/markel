@@ -1,0 +1,212 @@
+/* One study palette per subject. Shared by the course index and lesson pages. */
+
+[data-subject="matematicas"] {
+  --subject-accent: #315E9C;
+  --subject-deep: #203D65;
+  --subject-soft: #E4EAF2;
+  --subject-wash: #F5F7FA;
+  --subject-line: #C7D4E4;
+  --subject-light: #D6DFEB;
+}
+
+[data-subject="naturals"] {
+  --subject-accent: #2D6653;
+  --subject-deep: #24483F;
+  --subject-soft: #E4EBE9;
+  --subject-wash: #F4F7F6;
+  --subject-line: #C6D6D1;
+  --subject-light: #D5E0DD;
+}
+
+[data-subject="socials"] {
+  --subject-accent: #9D5337;
+  --subject-deep: #663624;
+  --subject-soft: #F2E9E5;
+  --subject-wash: #FAF6F5;
+  --subject-line: #E5D1C9;
+  --subject-light: #EBDDD7;
+}
+
+[data-subject="castella"] {
+  --subject-accent: #953C52;
+  --subject-deep: #612735;
+  --subject-soft: #F1E6E9;
+  --subject-wash: #FAF5F6;
+  --subject-line: #E2CAD0;
+  --subject-light: #EAD8DC;
+}
+
+[data-subject="catala"] {
+  --subject-accent: #825B12;
+  --subject-deep: #543B0C;
+  --subject-soft: #EFEAE0;
+  --subject-wash: #F9F7F3;
+  --subject-line: #DDD3BF;
+  --subject-light: #E6DED0;
+}
+
+[data-subject="emprenedoria"] {
+  --subject-accent: #167070;
+  --subject-deep: #0E4949;
+  --subject-soft: #E1ECEC;
+  --subject-wash: #F3F8F8;
+  --subject-line: #C0D8D8;
+  --subject-light: #D0E2E2;
+}
+
+[data-subject="valors-etics"] {
+  --subject-accent: #8C567B;
+  --subject-deep: #5B3850;
+  --subject-soft: #F0E9EE;
+  --subject-wash: #F9F7F8;
+  --subject-line: #E0D1DB;
+  --subject-light: #E8DDE5;
+}
+
+[data-subject="tecnologia"] {
+  --subject-accent: #4E6275;
+  --subject-deep: #33404C;
+  --subject-soft: #E8EBED;
+  --subject-wash: #F6F7F8;
+  --subject-line: #CFD5DA;
+  --subject-light: #DCE0E3;
+}
+
+[data-subject="musica"] {
+  --subject-accent: #7049A0;
+  --subject-deep: #492F68;
+  --subject-soft: #ECE7F3;
+  --subject-wash: #F8F6FA;
+  --subject-line: #D8CEE5;
+  --subject-light: #E2DBEC;
+}
+
+
+html[data-subject] {
+  --green: var(--subject-accent);
+  --accent: var(--subject-accent);
+  --accent-2: var(--subject-deep);
+  --accent-soft: var(--subject-soft);
+  --bg: var(--subject-wash);
+  --paper: #fff;
+  --line: var(--subject-line);
+}
+
+html[data-subject] body {
+  background: var(--subject-wash);
+}
+
+html[data-subject] .skip {
+  position: absolute;
+  top: -100px;
+  left: 12px;
+  padding: 12px;
+  background: #fff;
+  color: var(--subject-deep);
+  z-index: 10;
+}
+
+html[data-subject] .skip:focus {
+  top: 10px;
+}
+
+html[data-subject] .page-head {
+  background: var(--subject-soft);
+  border-top: 5px solid var(--subject-accent);
+}
+
+html[data-subject] .page-head h1 {
+  color: var(--subject-deep);
+}
+
+html[data-subject] .hero {
+  background: var(--subject-deep);
+  color: #fff;
+}
+
+html[data-subject] .hero :is(.back, .crumbs, .crumbs a, .eyebrow, .hero__intro, .small, .section-nav a, .pager a) {
+  color: var(--subject-light);
+}
+
+html[data-subject] .hero .progress__track {
+  background: rgba(255, 255, 255, .22);
+}
+
+html[data-subject] .hero #progress-bar {
+  background: var(--subject-light);
+}
+
+html[data-subject] .hero progress#progress-bar,
+html[data-subject] .hero progress::-webkit-progress-bar {
+  background: rgba(255, 255, 255, .22);
+}
+
+html[data-subject] progress::-webkit-progress-value {
+  background: var(--subject-accent);
+}
+
+html[data-subject] progress::-moz-progress-bar {
+  background: var(--subject-accent);
+}
+
+html[data-subject] .hero progress::-webkit-progress-value {
+  background: var(--subject-light);
+}
+
+html[data-subject] .hero progress::-moz-progress-bar {
+  background: var(--subject-light);
+}
+
+html[data-subject] :is(input[type="radio"], input[type="checkbox"], input[type="range"], progress) {
+  accent-color: var(--subject-accent);
+}
+
+html[data-subject] :focus-visible {
+  outline-color: var(--subject-accent);
+}
+
+html[data-subject] .hero :focus-visible {
+  outline-color: #fff;
+}
+
+html[data-subject] :is(.callout, .flow, .sector-flow > div, .heart-grid > div, .cell-flow, .visual-prompt, thead) {
+  background: var(--subject-soft);
+}
+
+html[data-subject] .options label:has(input:checked) {
+  background: var(--subject-soft);
+  border-color: var(--subject-accent);
+}
+
+html[data-subject] :is(.exercise, .flashcard) {
+  background: #fff;
+}
+
+html[data-subject] :is(.item-detail, .item-arrow, .item-number) {
+  color: var(--subject-accent);
+}
+
+html[data-subject] .index-link:hover {
+  background: var(--subject-soft);
+}
+
+/* The subject list keeps its normal labels and navigation. */
+.index-link[data-subject] {
+  --green: var(--subject-accent);
+  background: var(--subject-wash);
+  border-inline-start: 4px solid var(--subject-accent);
+  border-radius: 6px;
+  margin-block: 4px;
+}
+
+.index-link[data-subject]:hover {
+  background: var(--subject-soft);
+}
+
+.index-link[data-subject] :is(.item-title, .item-number, .item-arrow, .item-detail) {
+  color: var(--subject-accent);
+}
+
+.index-link[data-subject]:focus-visible {
+  outline-color: var(--subject-accent);
+}
